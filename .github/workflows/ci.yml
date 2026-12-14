@@ -46,7 +46,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
           components: rustfmt
@@ -64,7 +64,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
           components: clippy
@@ -93,7 +93,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
 
@@ -137,7 +137,7 @@ jobs:
           ref: ${{ env.ORION_REV }}
           path: orion-src
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
 
@@ -170,7 +170,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
 
@@ -198,7 +198,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
 
@@ -250,7 +250,7 @@ jobs:
           ref: ${{ env.ORION_REV }}
           path: orion-src
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
 
@@ -308,7 +308,7 @@ jobs:
           ref: ${{ env.ORION_REV }}
           path: orion-src
 
-      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master (toolchain from `with`)
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master (toolchain from `with`)
         with:
           toolchain: "1.100"
 
